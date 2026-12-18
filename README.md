@@ -9,7 +9,7 @@ Built with Electron, React, TypeScript, `yt-dlp`, and FFmpeg.
 
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-blue)
 ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-green)
-![Version](https://img.shields.io/badge/version-1.0.6-blueviolet)
+![Version](https://img.shields.io/badge/version-1.0.0-blueviolet)
 
 </div>
 
