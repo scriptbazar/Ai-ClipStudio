@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="build/icon.png" alt="AI ClipStudio" width="96" />
 
 # AI ClipStudio
 
