@@ -1,0 +1,29 @@
+{
+  "updatedAt": "2026-12-22T17:10:00.000Z",
+  "deals": [
+    {
+      "id": "contentrewards-discover",
+      "title": "Browse Active Clipping Campaigns on Content Rewards",
+      "creator": "Content Rewards",
+      "platform": "YouTube, TikTok, Instagram",
+      "status": "Open",
+      "url": "https://contentrewards.com/r/creator-0a366268"
+    },
+    {
+      "id": "clipster-discover",
+      "title": "Browse Active UGC & Music Clipping Briefs (India IMPS)",
+      "creator": "Clipster",
+      "platform": "YouTube, TikTok, Instagram",
+      "status": "Open",
+      "url": "https://clipster.com/r/ganesh875"
+    },
+    {
+      "id": "vyro-discover",
+      "title": "Browse Verified-View Clipping Campaigns on Vyro",
+      "creator": "Vyro",
+      "platform": "YouTube, TikTok, Instagram",
+      "status": "Open",
+      "url": "https://app.vyro.com/login?ref=sdqn9uf6"
+    }
+  ]
+}
