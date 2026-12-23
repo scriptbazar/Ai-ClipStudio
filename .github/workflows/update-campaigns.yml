@@ -8,9 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-campaigns-feed
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -22,6 +27,9 @@ jobs:
 
       - name: Refresh campaigns.json
         run: node scripts/update-campaigns.mjs
+
+      - name: Validate campaigns.json
+        run: node -e "const d = JSON.parse(require('node:fs').readFileSync('campaigns.json','utf8')); if (!Array.isArray(d.deals) || d.deals.length === 0) process.exit(1)"
 
       - name: Commit updated campaigns.json
         run: |
