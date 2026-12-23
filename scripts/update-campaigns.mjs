@@ -60,11 +60,14 @@ export function normalizeTitleKey(title) {
 		.trim()
 }
 
+const CTA_TITLE_RE = /^(?:view|join|open|browse|apply|see|explore|start)(?:\s+(?:the|this))?\s+(?:campaign|deal|brief|offer|now|more)?$/i
+
 export function isBogusDeal(deal) {
 	if (!deal || typeof deal !== 'object') return true
 	const title = typeof deal.title === 'string' ? deal.title.trim() : ''
 	const url = typeof deal.url === 'string' ? deal.url.trim() : ''
 	if (title.length < 4 || !/^https:\/\//i.test(url)) return true
+	if (CTA_TITLE_RE.test(title)) return true
 	if (title.toLowerCase() === 'whop' && url.toLowerCase().includes('whop.com')) return true
 	try {
 		const parsed = new URL(url)
@@ -212,12 +215,17 @@ export function parseDiscoverCards(html) {
 		if (/^\/c\/campaigns\/[0-9a-f-]{36}$/i.test(href) && !seen.has(href)) {
 			const ariaMatch = /aria-label=["']Preview\s+([^"']+)["']/i.exec(attrs)
 			const innerText = stripTags(rawInner)
-			const title = (ariaMatch?.[1] ?? innerText).replace(/\s+/g, ' ').trim().slice(0, 140)
-			if (title.length >= 4) {
+			const rawTitle = ariaMatch?.[1] ? stripTags(ariaMatch[1]) : innerText
+			const title = rawTitle.replace(/\s+/g, ' ').trim().slice(0, 140)
+			if (title.length >= 4 && !CTA_TITLE_RE.test(title)) {
+				const imgMatch = /<img[^>]*src=["'](https:\/\/crusercontent\.com\/[^"']+)["']/i.exec(rawInner)
+				if (!imgMatch?.[1]) {
+					match = anchorRe.exec(html)
+					continue
+				}
 				seen.add(href)
 				const poolMatch = /\$\s?[\d,]+(?:\.\d+)?[KM]?\s*pool/i.exec(innerText)
 				const rateMatch = /\$\s?[\d,]+(?:\.\d+)?\s*(?:\/\s*1k|per\s*1k)/i.exec(innerText)
-				const imgMatch = /<img[^>]*src=["'](https:\/\/crusercontent\.com\/[^"']+)["']/i.exec(rawInner)
 				const rewardText = (rateMatch?.[0] ?? poolMatch?.[0])?.trim()
 				const kind = poolMatch ? 'pool' : rateMatch ? 'rate' : undefined
 				const candidate = {
@@ -226,7 +234,7 @@ export function parseDiscoverCards(html) {
 					creator: 'Content Rewards',
 					...(rewardText ? {rewardText} : {}),
 					...(kind ? {kind} : {}),
-					...(imgMatch?.[1] ? {posterUrl: imgMatch[1]} : {}),
+					posterUrl: imgMatch[1],
 					status: 'Accepting clips',
 					url: `https://contentrewards.com${href}`
 				}
