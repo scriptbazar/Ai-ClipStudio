@@ -120,6 +120,28 @@
       "posterUrl": "https://cdn.vyro.com/XBfl7yec/$XBfl7yec.png",
       "status": "Live",
       "url": "https://app.vyro.com/login?ref=sdqn9uf6"
+    },
+    {
+      "id": "cr-gta6-foltyn",
+      "title": "GTA 6 x Foltyn",
+      "creator": "Content Rewards · Clipping Hall of Fame",
+      "rewardText": "$1.50 / 1K",
+      "budgetText": "$4,500 budget",
+      "kind": "rate",
+      "platform": "YouTube, TikTok",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/r/creator-0a366268"
+    },
+    {
+      "id": "clipster-herald-championship",
+      "title": "The Herald Championship [CLIPPING]",
+      "creator": "Clipster (India IMPS)",
+      "rewardText": "$1.50 / 1K",
+      "budgetText": "$2,009 left of $2,400",
+      "kind": "rate",
+      "platform": "YouTube, TikTok, Instagram",
+      "status": "Open",
+      "url": "https://clipster.com/r/ganesh875"
     }
   ]
 }
