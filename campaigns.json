@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:57:00.000Z",
+  "updatedAt": "2026-12-23T18:18:54.820Z",
   "deals": [
     {
       "id": "cr-cod-mw4-dmz",
@@ -29,7 +29,7 @@
       "id": "cr-timthetatman-gaming",
       "title": "$10,000 TimTheTatMan Gaming Campaign",
       "creator": "Content Rewards · Reach",
-      "rewardText": "$1.00 / 1K",
+      "rewardText": "$1 /1K",
       "budgetText": "$8,194 left of $10,000",
       "kind": "rate",
       "platform": "YouTube, TikTok, Instagram, X",
@@ -125,7 +125,7 @@
       "id": "cr-gta6-foltyn",
       "title": "GTA 6 x Foltyn",
       "creator": "Content Rewards · Clipping Hall of Fame",
-      "rewardText": "$1.50 / 1K",
+      "rewardText": "$1.50 /1K",
       "budgetText": "$4,500 budget",
       "kind": "rate",
       "platform": "YouTube, TikTok",
@@ -144,6 +144,64 @@
       "posterUrl": "https://static.clipcdn.com/campaigns/icons/7eae569f-5f74-4b8b-b6dc-d79952ff0f37-image.webp",
       "status": "Open",
       "url": "https://clipster.com/r/ganesh875"
+    },
+    {
+      "id": "cr-f458979e9f14",
+      "title": "Beast Games World Champions | Canada View Majority",
+      "creator": "Content Rewards",
+      "rewardText": "$0.75 per 1K",
+      "kind": "rate",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/campaigns/thumbnails/69fc56dd-6381-444c-bfa8-7788b01d7391.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/d193a618-beb1-4add-867d-f458979e9f14"
+    },
+    {
+      "id": "cr-7a0c08bbbaf1",
+      "title": "Beast Games World Champions | UK View Majority",
+      "creator": "Content Rewards",
+      "rewardText": "$0.75 per 1K",
+      "kind": "rate",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/campaigns/thumbnails/2e08e0be-0464-49dd-a602-d9a258c69dd8.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/a8d7946b-895d-4f70-ac5b-7a0c08bbbaf1"
+    },
+    {
+      "id": "cr-8a965c3b6fca",
+      "title": "TUCKER CARLSON CLIPPING",
+      "creator": "Content Rewards",
+      "rewardText": "$1 /1K",
+      "kind": "rate",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30/campaigns/thumbnails/f3668e15-bab7-401b-ad5f-f87a27bd328a.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/d286059b-767b-4b53-a807-8a965c3b6fca"
+    },
+    {
+      "id": "cr-cdbc14a3cdfe",
+      "title": "Sydeon, QuarterJade & Masayoshi Gaming Campaign",
+      "creator": "Content Rewards",
+      "rewardText": "$1 /1K",
+      "kind": "rate",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/330289ad-0097-42e5-b57d-e5f9738b326e.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe"
+    },
+    {
+      "id": "cr-8a2c3049be6e",
+      "title": "CrownCards (Easy clipping!)",
+      "creator": "Content Rewards",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/16fe0b76-ec8f-4843-84e4-8670801c5df2/campaigns/thumbnails/9fcd4523-9082-4c88-9e3c-718c2715ea0f.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/1315a1a0-f644-438d-a38b-8a2c3049be6e"
+    },
+    {
+      "id": "cr-98efa75424cb",
+      "title": "Groups Watcher",
+      "creator": "Content Rewards",
+      "rewardText": "$4 /1K",
+      "kind": "rate",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/2a4038c8-fcab-4c85-acf1-a15a27dcf32d/campaigns/thumbnails/ac897062-dcbd-4880-870b-87f0a228349e.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/776d2a5b-943c-4e20-9488-98efa75424cb"
     }
   ]
 }
