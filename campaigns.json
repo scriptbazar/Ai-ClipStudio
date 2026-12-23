@@ -1,141 +1,149 @@
 {
-  "updatedAt": "2026-12-23T03:47:26.852Z",
+  "updatedAt": "2026-12-23T01:57:00.000Z",
   "deals": [
     {
-      "id": "cr-3f68df810602",
-      "title": "View campaign",
-      "creator": "Content Rewards",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602"
-    },
-    {
-      "id": "cr-c1ecd26233de",
-      "title": "Join Campaign",
-      "creator": "Content Rewards",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de"
-    },
-    {
-      "id": "cr-56b8a5403ab5",
-      "title": "$10,000 TimTheTatMan Gaming Campaign",
-      "creator": "Content Rewards",
-      "rewardText": "$1 /1K",
+      "id": "cr-cod-mw4-dmz",
+      "title": "Call of Duty - MW4 DMZ Action Extraction Clipping",
+      "creator": "Content Rewards · Clipping Culture",
+      "rewardText": "Up to $2.00 / 1K",
+      "budgetText": "$11,532 left of $17,000",
       "kind": "rate",
-      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/7f81be35-1ee6-4dfa-b91b-1b4010cf668e.webp",
+      "platform": "TikTok, Instagram",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=1200,quality=75,format=auto,onerror=redirect/a581a2a2-b79c-5f3c-b374-bab179ed49dc/campaigns/thumbnails/e4d05bf1-4a96-48ca-a251-431a41d93b71.webp",
       "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/4e8f7d3a-4582-4323-a4e9-56b8a5403ab5"
-    },
-    {
-      "id": "cr-7a0c08bbbaf1",
-      "title": "Beast Games World Champions | UK View Majority",
-      "creator": "Content Rewards",
-      "rewardText": "$0.75 per 1K",
-      "kind": "rate",
-      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/campaigns/thumbnails/2e08e0be-0464-49dd-a602-d9a258c69dd8.webp",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/a8d7946b-895d-4f70-ac5b-7a0c08bbbaf1"
-    },
-    {
-      "id": "cr-8a965c3b6fca",
-      "title": "TUCKER CARLSON CLIPPING",
-      "creator": "Content Rewards",
-      "rewardText": "$1 /1K",
-      "kind": "rate",
-      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/a5a5c8c5-60eb-5ecd-b1de-31ccc32e1b30/campaigns/thumbnails/f3668e15-bab7-401b-ad5f-f87a27bd328a.webp",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/d286059b-767b-4b53-a807-8a965c3b6fca"
-    },
-    {
-      "id": "cr-3baf9590a71e",
-      "title": "GTA 6 x Foltyn",
-      "creator": "Content Rewards",
-      "rewardText": "$1.50 /1K",
-      "kind": "rate",
-      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/dfd8b540-970e-500c-8d31-07e8ebe24518/campaigns/thumbnails/dc33a07e-5a73-4f78-9665-2c4fdb15b194.webp",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e"
-    },
-    {
-      "id": "cr-cdbc14a3cdfe",
-      "title": "Sydeon, QuarterJade &amp; Masayoshi Gaming Campaign",
-      "creator": "Content Rewards",
-      "rewardText": "$1 /1K",
-      "kind": "rate",
-      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/330289ad-0097-42e5-b57d-e5f9738b326e.webp",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe"
-    },
-    {
-      "id": "cr-f458979e9f14",
-      "title": "Beast Games World Champions | Canada View Majority",
-      "creator": "Content Rewards",
-      "rewardText": "$0.75 per 1K",
-      "kind": "rate",
-      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/39e747b5-a3dd-54c5-a2b6-26239ffd61ee/campaigns/thumbnails/69fc56dd-6381-444c-bfa8-7788b01d7391.webp",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/d193a618-beb1-4add-867d-f458979e9f14"
-    },
-    {
-      "id": "cr-8a2c3049be6e",
-      "title": "CrownCards (Easy clipping!)",
-      "creator": "Content Rewards",
-      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/16fe0b76-ec8f-4843-84e4-8670801c5df2/campaigns/thumbnails/9fcd4523-9082-4c88-9e3c-718c2715ea0f.webp",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/1315a1a0-f644-438d-a38b-8a2c3049be6e"
-    },
-    {
-      "id": "cr-98efa75424cb",
-      "title": "Groups Watcher",
-      "creator": "Content Rewards",
-      "rewardText": "$4 /1K",
-      "kind": "rate",
-      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/2a4038c8-fcab-4c85-acf1-a15a27dcf32d/campaigns/thumbnails/ac897062-dcbd-4880-870b-87f0a228349e.webp",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/776d2a5b-943c-4e20-9488-98efa75424cb"
-    },
-    {
-      "id": "cr-4c01d336877a",
-      "title": "ExoticLoot (Roblox)",
-      "creator": "Content Rewards",
-      "rewardText": "$1.50 /1K",
-      "kind": "rate",
-      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/16fe0b76-ec8f-4843-84e4-8670801c5df2/campaigns/thumbnails/e4720197-4469-4c72-8d2e-edcb60e9d194.webp",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/927a5164-d7cd-48c9-9e0f-4c01d336877a"
-    },
-    {
-      "id": "cr-ea432d25a563",
-      "title": "Swizztech - Vodka Only (Club Mix) | GTA VI, Party",
-      "creator": "Content Rewards",
-      "rewardText": "$1 /1K",
-      "kind": "rate",
-      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/campaigns/thumbnails/de5b9330-6520-43dd-bbcf-f0583c79703b.webp",
-      "status": "Accepting clips",
-      "url": "https://contentrewards.com/c/campaigns/d5db90ee-b239-4e2f-8b01-ea432d25a563"
-    },
-    {
-      "id": "contentrewards-discover",
-      "title": "Browse Active Clipping Campaigns on Content Rewards",
-      "creator": "Content Rewards",
-      "platform": "YouTube, TikTok, Instagram",
-      "status": "Open",
       "url": "https://contentrewards.com/r/creator-0a366268"
     },
     {
-      "id": "clipster-discover",
-      "title": "Browse Active UGC & Music Clipping Briefs (India IMPS)",
-      "creator": "Clipster",
+      "id": "cr-sega-stranger-than-heaven",
+      "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
+      "creator": "Content Rewards · Clipping Culture",
+      "rewardText": "Up to $2.00 / 1K",
+      "budgetText": "$15,514 left of $24,000",
+      "kind": "rate",
       "platform": "YouTube, TikTok, Instagram",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=1200,quality=75,format=auto,onerror=redirect/a581a2a2-b79c-5f3c-b374-bab179ed49dc/campaigns/thumbnails/49f8e111-18e2-4dbb-a6b2-675f2b3d7e5f.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/r/creator-0a366268"
+    },
+    {
+      "id": "cr-timthetatman-gaming",
+      "title": "$10,000 TimTheTatMan Gaming Campaign",
+      "creator": "Content Rewards · Reach",
+      "rewardText": "$1.00 / 1K",
+      "budgetText": "$8,194 left of $10,000",
+      "kind": "rate",
+      "platform": "YouTube, TikTok, Instagram, X",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/7f81be35-1ee6-4dfa-b91b-1b4010cf668e.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/r/creator-0a366268"
+    },
+    {
+      "id": "milktatz-crowncards-clipping",
+      "title": "MILKTATZ CrownCards Clipping",
+      "creator": "MILKTATZ.CROWNCARDS CLIPS",
+      "rewardText": "$1.00 / 1K",
+      "budgetText": "$202 left of $1,000",
+      "kind": "rate",
+      "platform": "YouTube, Facebook",
+      "posterUrl": "https://raw.githubusercontent.com/scriptbazar/Ai-ClipStudio/main/campaigns/milktatz-crowncards.avif",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/r/creator-0a366268"
+    },
+    {
+      "id": "clipster-official-clipping",
+      "title": "Clipster [CLIPPING]",
+      "creator": "Clipster (India IMPS)",
+      "rewardText": "$2.00 / 1K",
+      "budgetText": "$9,657 left of $10,000",
+      "kind": "rate",
+      "platform": "YouTube, TikTok, Instagram",
+      "posterUrl": "https://static.clipcdn.com/campaigns/icons/2026-04-30T12-42-23.056Z-unnamed--4--png",
       "status": "Open",
       "url": "https://clipster.com/r/ganesh875"
     },
     {
-      "id": "vyro-discover",
-      "title": "Browse Verified-View Clipping Campaigns on Vyro",
-      "creator": "Vyro",
+      "id": "clipster-stranger-than-heaven-fr",
+      "title": "Stranger Than Heaven [CLIPPING] France",
+      "creator": "Clipster (India IMPS)",
+      "rewardText": "$2.50 / 1K",
+      "budgetText": "$2,411 left of $2,550",
+      "kind": "rate",
       "platform": "YouTube, TikTok, Instagram",
+      "posterUrl": "https://static.clipcdn.com/campaigns/icons/917de369-24ea-452c-b21b-d81d20624b1d-image.webp",
       "status": "Open",
+      "url": "https://clipster.com/r/ganesh875"
+    },
+    {
+      "id": "clipster-rugsfun-streamers",
+      "title": "RugsFun - Streamers Clipping",
+      "creator": "Clipster (India IMPS)",
+      "rewardText": "$1.50 / 1K",
+      "budgetText": "$1,828 left of $1,938",
+      "kind": "rate",
+      "platform": "TikTok, Instagram, X",
+      "posterUrl": "https://static.clipcdn.com/campaigns/icons/5897afaa-8aae-4dab-8593-d9292a3d07f2-image.webp",
+      "status": "Open",
+      "url": "https://clipster.com/r/ganesh875"
+    },
+    {
+      "id": "vyro-smitty-the-goat",
+      "title": "Smitty The Goat Viral Clips",
+      "creator": "Vyro · Smitty Wealth",
+      "rewardText": "$2.10 / 1K",
+      "budgetText": "15% paid out",
+      "kind": "rate",
+      "platform": "YouTube, TikTok, Instagram",
+      "posterUrl": "https://cdn.vyro.com/QOjKzFDu/$QOjKzFDu.png",
+      "status": "Live",
       "url": "https://app.vyro.com/login?ref=sdqn9uf6"
+    },
+    {
+      "id": "vyro-cooked-for-a-monkey",
+      "title": "I Cooked For a Monkey (YT only)",
+      "creator": "Vyro · Tastebuds",
+      "rewardText": "$2.00 / 1K",
+      "budgetText": "21% paid out",
+      "kind": "rate",
+      "platform": "YouTube",
+      "posterUrl": "https://cdn.vyro.com/ccW2yC8J/$ccW2yC8J.png",
+      "status": "Live",
+      "url": "https://app.vyro.com/login?ref=sdqn9uf6"
+    },
+    {
+      "id": "vyro-anfar-midnight-frost",
+      "title": "Anfar Midnight Forst Series",
+      "creator": "Vyro · ANFAR USA",
+      "rewardText": "$1.75 / 1K",
+      "budgetText": "5% paid out",
+      "kind": "rate",
+      "platform": "YouTube, TikTok, Instagram",
+      "posterUrl": "https://cdn.vyro.com/XBfl7yec/$XBfl7yec.png",
+      "status": "Live",
+      "url": "https://app.vyro.com/login?ref=sdqn9uf6"
+    },
+    {
+      "id": "cr-gta6-foltyn",
+      "title": "GTA 6 x Foltyn",
+      "creator": "Content Rewards · Clipping Hall of Fame",
+      "rewardText": "$1.50 / 1K",
+      "budgetText": "$4,500 budget",
+      "kind": "rate",
+      "platform": "YouTube, TikTok",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=1200,quality=75,format=auto,onerror=redirect/dfd8b540-970e-500c-8d31-07e8ebe24518/campaigns/thumbnails/dc33a07e-5a73-4f78-9665-2c4fdb15b194.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/r/creator-0a366268"
+    },
+    {
+      "id": "clipster-herald-championship",
+      "title": "The Herald Championship [CLIPPING]",
+      "creator": "Clipster (India IMPS)",
+      "rewardText": "$1.50 / 1K",
+      "budgetText": "$2,009 left of $2,400",
+      "kind": "rate",
+      "platform": "YouTube, TikTok, Instagram",
+      "posterUrl": "https://static.clipcdn.com/campaigns/icons/7eae569f-5f74-4b8b-b6dc-d79952ff0f37-image.webp",
+      "status": "Open",
+      "url": "https://clipster.com/r/ganesh875"
     }
   ]
 }
