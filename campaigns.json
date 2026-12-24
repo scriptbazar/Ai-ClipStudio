@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:18:54.820Z",
+  "updatedAt": "2026-12-24T03:50:44.565Z",
   "deals": [
     {
       "id": "cr-cod-mw4-dmz",
@@ -202,6 +202,56 @@
       "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/2a4038c8-fcab-4c85-acf1-a15a27dcf32d/campaigns/thumbnails/ac897062-dcbd-4880-870b-87f0a228349e.webp",
       "status": "Accepting clips",
       "url": "https://contentrewards.com/c/campaigns/776d2a5b-943c-4e20-9488-98efa75424cb"
+    },
+    {
+      "id": "cr-5860c7e2b59f",
+      "title": "YourRAGE $10,000 Pool Campaign",
+      "creator": "Content Rewards",
+      "rewardText": "$10,000 Pool",
+      "kind": "pool",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/fe520411-733d-5812-a383-b56f9575d049/campaigns/thumbnails/de32f70f-13ad-43d1-aa40-713248fb8a4e.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/0649d617-c731-43ea-a825-5860c7e2b59f"
+    },
+    {
+      "id": "cr-4c01d336877a",
+      "title": "ExoticLoot (Roblox)",
+      "creator": "Content Rewards",
+      "rewardText": "$1.50 /1K",
+      "kind": "rate",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/16fe0b76-ec8f-4843-84e4-8670801c5df2/campaigns/thumbnails/e4720197-4469-4c72-8d2e-edcb60e9d194.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/927a5164-d7cd-48c9-9e0f-4c01d336877a"
+    },
+    {
+      "id": "cr-ea432d25a563",
+      "title": "Swizztech - Vodka Only (Club Mix) | GTA VI, Party",
+      "creator": "Content Rewards",
+      "rewardText": "$1 /1K",
+      "kind": "rate",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/8caa4416-8b1b-5ec8-8fe0-6593859bb2d3/campaigns/thumbnails/de5b9330-6520-43dd-bbcf-f0583c79703b.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/d5db90ee-b239-4e2f-8b01-ea432d25a563"
+    },
+    {
+      "id": "cr-c1ecd26233de",
+      "title": "Howard Lutnick Clipping",
+      "creator": "Content Rewards",
+      "rewardText": "$1.35 /1K",
+      "kind": "rate",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/f30ae1b6-4d4e-500e-9742-07f43aa53c60/campaigns/thumbnails/f0747409-da1d-41d5-a971-41b7d88f1755.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de"
+    },
+    {
+      "id": "cr-e2d5dd1b3dad",
+      "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
+      "creator": "Content Rewards",
+      "rewardText": "$2 /1K",
+      "kind": "rate",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/b5d86b5d-b3a3-5970-809c-81b92ccff73c/campaigns/thumbnails/9a142fe0-e757-487d-9929-475c4c5bd303.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/491167cf-de51-4f1a-aa8a-e2d5dd1b3dad"
     }
   ]
 }
