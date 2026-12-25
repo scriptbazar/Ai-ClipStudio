@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:50:44.565Z",
+  "updatedAt": "2026-12-25T03:35:35.957Z",
   "deals": [
     {
       "id": "cr-cod-mw4-dmz",
@@ -252,6 +252,14 @@
       "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=3840,quality=75,format=auto,onerror=redirect/b5d86b5d-b3a3-5970-809c-81b92ccff73c/campaigns/thumbnails/9a142fe0-e757-487d-9929-475c4c5bd303.webp",
       "status": "Accepting clips",
       "url": "https://contentrewards.com/c/campaigns/491167cf-de51-4f1a-aa8a-e2d5dd1b3dad"
+    },
+    {
+      "id": "cr-eedd7dcd1d16",
+      "title": "Bad Taste Clipping",
+      "creator": "Content Rewards",
+      "posterUrl": "https://crusercontent.com/cdn-cgi/image/width=750,quality=75,format=auto,onerror=redirect/07f11898-4a1a-5b98-a340-ca5b8b7d83ba/campaigns/thumbnails/eac9ed1e-d0fb-4ee0-acf3-f9e25f2e52d2.webp",
+      "status": "Accepting clips",
+      "url": "https://contentrewards.com/c/campaigns/d3a45c35-29d5-4538-9fee-eedd7dcd1d16"
     }
   ]
 }
